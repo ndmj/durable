@@ -1,0 +1,10 @@
+{
+    "manifest_version": 1,
+    "classes": [
+        {
+            "name": "TestDurableObject",
+            "path": "classes/TestDurableObject.js",
+            "entrypoint": "entrypoint.js" 
+        }
+    ]
+}
